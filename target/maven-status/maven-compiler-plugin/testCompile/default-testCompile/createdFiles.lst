@@ -1,0 +1,11 @@
+cz/cvut/fit/tjv_semestral/Service/ReviewServiceTest.class
+cz/cvut/fit/tjv_semestral/TjvSemestralApplicationTests.class
+cz/cvut/fit/tjv_semestral/Repository/ProductRepositoryTest.class
+cz/cvut/fit/tjv_semestral/Controller/ReviewControllerTest.class
+cz/cvut/fit/tjv_semestral/MapperTest.class
+cz/cvut/fit/tjv_semestral/Controller/ProductControllerTest.class
+cz/cvut/fit/tjv_semestral/Repository/OrderRepositoryTest.class
+cz/cvut/fit/tjv_semestral/Controller/OrderControllerTest.class
+cz/cvut/fit/tjv_semestral/Service/OrderServiceTests.class
+cz/cvut/fit/tjv_semestral/Service/ProductServiceTests.class
+cz/cvut/fit/tjv_semestral/Repository/ReviewRepositoryTest.class
